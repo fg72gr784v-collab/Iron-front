@@ -1,0 +1,5 @@
+IRON FRONT 0.11.0 – Interface & Camera Overhaul
+
+Alle Spieldateien (index.html, manifest.json, sw.js, icon.png, menu-art.webp, terrain-l0.js bis terrain-l3.js) in das GitHub-Hauptverzeichnis hochladen. TXT-Dateien sind Hinweise. Vorhandene Musikdatei im Hauptverzeichnis behalten.
+
+Neue Startseite mit mehreren lokalen Spielständen, Kartenauswahl und Einzelspieler-Geschwindigkeiten. Schwebende Bedienelemente, kompakte Produktions-/Forschungs-/Diplomatiemenüs, Europa-Übersicht mit angepasstem horizontalen Maßstab. Gold entspricht bisheriger RM-Ressource. Getreide wird einfach erzeugt, hat noch keinen Verbrauch. Markt und Quest sind vorbereitete Menüs, noch keine Spielmechaniken. Die 5%-Haltepunkte sind weiterhin nicht umgesetzt.
