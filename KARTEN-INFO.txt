@@ -1,0 +1,7 @@
+IRON FRONT 0.9.9 – Terrain Foundation
+Europa: -25 bis 45 Grad Ost, 34 bis 71 Grad Nord; identisch zur Spielprojektion.
+4 Detailstufen: 1024x512, 2048x1024, 4096x2048, 8192x4096. 170 WebP-Kacheln à 512x512.
+Die NASA-Grundkarte stammt aus dem lokal vorhandenen Basemap-Datenpaket (bmng.jpg, 5400x2700 global, Europa-Ausschnitt ca. 1050x555). Credit: NASA Earth Observatory, Blue Marble Next Generation. https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/
+Zusätzliche hochfrequente Details stammen aus den generierten IRON-FRONT-Texturen, nicht aus echten hochauflösenden Satellitendaten. Keine Spiegelung.
+Die Kacheln werden als vier JavaScript-Pakete ausgeliefert, pro Zoomstufe geladen und nur im sichtbaren Bereich dekodiert. Die maximale Texturauflösung ist 8192x4096, nicht 32768. Historische Grenzen bleiben wie zuvor vereinfacht; moderne Satellitendaten sind keine 1939-Aufnahmen.
+Upload: index.html, sw.js, manifest.json, icon.png und alle vier terrain-l*.js im gleichen GitHub-Verzeichnis. Bestehende Musik-MP3 unverändert beibehalten.
