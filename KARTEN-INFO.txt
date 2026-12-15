@@ -5,3 +5,5 @@ Die NASA-Grundkarte stammt aus dem lokal vorhandenen Basemap-Datenpaket (bmng.jp
 Zusätzliche hochfrequente Details stammen aus den generierten IRON-FRONT-Texturen, nicht aus echten hochauflösenden Satellitendaten. Keine Spiegelung.
 Die Kacheln werden als vier JavaScript-Pakete ausgeliefert, pro Zoomstufe geladen und nur im sichtbaren Bereich dekodiert. Die maximale Texturauflösung ist 8192x4096, nicht 32768. Historische Grenzen bleiben wie zuvor vereinfacht; moderne Satellitendaten sind keine 1939-Aufnahmen.
 Upload: index.html, sw.js, manifest.json, icon.png und alle vier terrain-l*.js im gleichen GitHub-Verzeichnis. Bestehende Musik-MP3 unverändert beibehalten.
+
+0.10.0: GSHHG intermediate Küsten und Basemap-Flussdaten, stilisierte Küstenwasserfarben (keine Tiefenmessung), 25% Gelände / 48% Besitz, grafische Stadtstempel. Spiellogik und 620 Gebiete unverändert; Küstenoptik kann von alten Treffergrenzen abweichen. Weiterhin 8192x4096, keine neuen echten HD-Quelldaten.
