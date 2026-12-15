@@ -1,0 +1,5 @@
+IRON FRONT 0.11.1 – Touch, Camera & Waypoints
+Upload: index.html, manifest.json, sw.js, icon.png, menu-art.webp, terrain-l0.js bis terrain-l3.js. Musikdatei wie bisher separat.
+Kamera: feste HUD-Ebene, Seitenzoom blockiert, Zoom bis 2400 %, Kartenrand kann sichtbar sein. Übersichtstaste zentriert die gesamte Karte.
+Wegpunkte: Armee(n) auswählen, Marsch/Angriff, hineinzoomen und einen goldenen Punkt auf einer Landverbindung antippen. 19 Zwischenpunkte im 5%-Raster. Einheiten halten dort. Einzelnen fahrenden oder haltenden Landverband auswählen, Weiter/Ziel oder Halt. Zwischenpositionen werden im Spielstand gespeichert.
+Grafik: zusätzliche synthetische Oberflächenstruktur bei Nahzoom. Geografische Quelldaten und HD-Kacheln unverändert; keine echte neue Satellitenauflösung. Artillerieradien, Weggefechte und Zusammenführen von Verbänden auf Wegpunkten noch nicht implementiert.
