@@ -1,0 +1,2 @@
+0.11.5 Visual Core – experimental
+New visual combat module: bursts, tracers, shells, bomb drop, impacts, smoke. Existing movement, damage and sprites unchanged. GLB and reference image included for future 3D integration; not rendered by the game yet. Existing unit IDs retained; research levels not implemented by this update.
